@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-luxury-beige: #F2EEE9;
+  --color-luxury-cream: #EAE6E1;
+  --color-forest-green: #1B3022;
+  --color-forest-light: #5A6E5F;
+  --color-beige-dark: #D1CEC7;
+  --color-gold-accent: #5A6E5F;
+}
+
+body {
+  background-color: var(--color-luxury-beige);
+  color: var(--color-forest-green);
+  font-family: var(--font-sans);
+}
+
+/* Custom scrollbar matching the dark-green palette */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-luxury-beige);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-forest-green);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-forest-light);
+}

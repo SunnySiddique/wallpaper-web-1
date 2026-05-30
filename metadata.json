@@ -1,0 +1,6 @@
+{
+  "name": "Wallspaces Wallpaper Design",
+  "description": "A luxury interior wallpaper design landing page showcasing customized, interactive wallpaper concepts with rich texture swatches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
